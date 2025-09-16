@@ -1,0 +1,30 @@
+/*
+  File: src/index.css
+  Author: Aalayah Rodriguez
+  StudentID: 801080934
+  Date: 2025-09-16
+  Description: styles, layout.
+*/
+
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f7faf9; color: #111; }
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+.nav { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; background: #0f766e; color: #fff; }
+.nav-left { display: flex; align-items: center; gap: 10px; }
+.brand { font-weight: 700; }
+.nav-links { display: flex; gap: 14px; list-style: none; margin: 0; padding: 0; }
+.nav a { color: #fff; text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+
+section { background: #fff; padding: 16px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,.06); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 14px; }
+.card { border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; background: #fff; }
+.card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); transform: translateY(-2px); transition: .15s; }
+.row { display: flex; gap: 10px; }
+.row input { flex: 1; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 8px; font-size: 14px; }
+.btn { margin-top: 10px; padding: 10px 14px; border: none; border-radius: 8px; background: #0f766e; color: #fff; cursor: pointer; }
+.btn:hover { opacity: .9; }
+.panel { padding: 10px 12px; border-left: 4px solid #0f766e; background: #ecfeff; border-radius: 8px; margin-bottom: 12px; }
